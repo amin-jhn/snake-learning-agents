@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+/data/
+/outputs/
+/artifacts/
+*.zip
+*.pkl
+*.joblib
+*.h5
+*.keras
